@@ -1,1 +1,1 @@
-Developed @ [GAIPS](http://gaips.inesc-id.pt/)
+Developed @ [GAIPS](http://gaips.inesc-id.pt/) INESC-ID, University of Lisbon
