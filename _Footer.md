@@ -1,1 +1,1 @@
-Test Footer
+Developed @ [GAIPS](http://gaips.inesc-id.pt/)
