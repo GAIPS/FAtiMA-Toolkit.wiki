@@ -6,4 +6,4 @@
 
 ## Integrated Authoring Tool Demo
 
-[![IAT](http://img.youtube.com/vi/6-oLZ_DJW2U/0.jpg)](https://www.youtube.com/watch?v=6-oLZ_DJW2U "Integrated Authoring Tool"
+[![IAT](http://img.youtube.com/vi/6-oLZ_DJW2U/1.jpg)](https://www.youtube.com/watch?v=6-oLZ_DJW2U "Integrated Authoring Tool")
