@@ -2,7 +2,11 @@
 
 ## Emotional Appraisal Demo
 
-[![IAT](http://img.youtube.com/vi/2TwWBnCVmUo/0.jpg)](https://youtu.be/2TwWBnCVmUo "Emotional Appraisal Video")
+[![IAT](http://img.youtube.com/vi/bCO1ObdoCrY/0.jpg)](https://youtu.be/bCO1ObdoCrY "Emotional Appraisal Video")
+
+## Emotional Decision Making Demo
+
+[![IAT](http://img.youtube.com/vi/biLkhVPzUVM/0.jpg)](https://www.youtube.com/watch?v=biLkhVPzUVM "Emotional Decision Making Video")
 
 ## Role Play Character Demo
 
