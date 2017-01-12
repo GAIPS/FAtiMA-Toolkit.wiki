@@ -1,8 +1,8 @@
 Welcome to the FAtiMA-Toolkit wiki!
 
-Check out our [Installation Manual](Installation Manual) to download a compiled version of the assets.
+To see how you can start using the assets right away in your game, please see our [Installation Manual](Installation Manual).
 
-You can learn more about authoring [here](Authoring).
+We also recommend that you read our [Authoring](Authoring) section.
 
-Finally, our [Videos](Videos) section shows some demonstrations of the different assets in the toolkit.
+You can also find [Videos](Videos) that demonstrate the different assets in the toolkit.
 
