@@ -6,6 +6,6 @@ Additionally, there is an asset named Integrated Authoring Tool, that aggregates
 
 You can download the authoring tools here:
 
-[Release 1.2](https://dl.dropboxusercontent.com/u/9291794/RAGE/AuthoringTools-2016-Dec-30.zip)
+[Authoring Tools - Version 1.2](https://dl.dropboxusercontent.com/u/9291794/RAGE/AuthoringTools-2016-Dec-30.zip)
 
 Note that for now, the tools are only available for the Windows platform.
