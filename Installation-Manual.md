@@ -8,4 +8,4 @@ Start by downloading a zip file of the compiled libraries that correspond to the
 
 Alternatively, you can use Visual Studio or another program to compile the libraries directly from the source code in the repository.
 
-After unzipping, copy the libraries to a folder that is recognized by the game engine and you are ready to use them.
+After unzipping, import the libraries to the game engine that you are using. In the case of Unity, this is done by simply copying the DLLs to somewhere inside the Assets folder of your game project.
