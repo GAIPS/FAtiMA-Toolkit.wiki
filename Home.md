@@ -1,6 +1,8 @@
 Welcome to the FAtiMA-Toolkit wiki!
 
-To get started you can donwload 
+Check out our [Installation Manual)(Installation Manual) to download a compiled version of the assets.
 
-Check out our [Videos](Videos) section for demonstrations of the different assets in the toolkit.
+You can learn more about authoring [here](Authoring).
+
+Finally, our [Videos](Videos) section shows some demonstrations of the different assets in the toolkit.
 
